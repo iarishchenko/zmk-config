@@ -1,0 +1,16 @@
+identifier: xzk_f411re
+name: XZK_F411RE
+type: keyboard
+arch: arm
+toolchain:
+  - zephyr
+  - gnuarmemb
+supported:
+  - counter
+  - gpio
+  - spi
+  - usb_device
+  - kscan
+ram: 128
+flash: 512
+vendor: xzk

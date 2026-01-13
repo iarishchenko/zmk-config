@@ -1,0 +1,7 @@
+# Copyright (c) 2025 Ivan Arishchenko <iarishchenko@yandex.ru>
+#
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_XZK_F411RE
+	bool "XKZ Keyboard"
+	select SOC_STM32F411XE
