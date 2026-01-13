@@ -1,0 +1,10 @@
+file_format: "1"
+id: xzk_f411re
+name: XZK_04
+type: board
+arch: arm
+features:
+  - keys
+outputs:
+  - usb
+url: https://none.com

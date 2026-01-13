@@ -1,0 +1,23 @@
+# Copyright (c) 2025 Ivan Arishchenko <iarishchenko@yandex.ru>
+#
+# SPDX-License-Identifier: Apache-2.0
+
+if BOARD_XZK_F411RE
+
+config INPUT
+    default y
+
+config SPI_STM32_INTERRUPT
+    default y
+    depends on SPI
+
+config ZMK_KEYBOARD_NAME
+    default "xzk 0.4"
+
+config ZMK_KSCAN_MATRIX_POLLING
+    default y
+
+config ZMK_POINTING
+    default y
+
+endif # BOARD_XZK_F411RE

@@ -1,0 +1,6 @@
+board:
+  name: xzk_f411re
+  full_name: XZK F411RE
+  vendor: xzk
+  socs:
+    - name: stm32f411xe
